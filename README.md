@@ -1,4 +1,4 @@
-# Predicting Hospital Readmission
+![istockphoto-1092510232-612x612](https://github.com/user-attachments/assets/724f8de3-7476-4ce2-b593-fce400bc69b9)
 
 Data606 Team C:
 
